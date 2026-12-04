@@ -163,20 +163,6 @@ It is built for Termux. Some parts (colors, prompts) may work elsewhere, but it 
 
 ---
 
-## 🗺 Roadmap
-
-- [x] Color schemes + custom theme builder
-- [x] Nerd Fonts, prompts, 20+ banners
-- [x] Zsh + Oh My Zsh setup
-- [x] Basic tools installer
-- [x] Android info banner
-- [ ] Favorites: save a full look under a name
-- [ ] Arrow-key menu navigation
-- [ ] Bangla / English menu language
-- [ ] Security tools menu
-- [ ] More themes and banners from the community
-
----
 
 ## 🤝 Contributing
 
