@@ -7,7 +7,7 @@
 ![version](https://img.shields.io/badge/version-0.0.1-ff5f9e?style=for-the-badge)
 ![platform](https://img.shields.io/badge/platform-Termux-7a5cff?style=for-the-badge&logo=android&logoColor=white)
 ![shell](https://img.shields.io/badge/shell-bash-00e5ff?style=for-the-badge&logo=gnubash&logoColor=black)
-![license](https://img.shields.io/github/license/<your-username>/termuxify?style=for-the-badge&color=50fa7b)
+![license](https://img.shields.io/github/license/Nabil-Official/Termuxify?style=for-the-badge&color=50fa7b)
 
 [Screenshot](#-screenshot) •
 [Features](#-features) •
@@ -69,8 +69,8 @@
 ```bash
 pkg update && pkg upgrade -y
 pkg install -y git
-git clone https://github.com/<your-username>/termuxify
-cd termuxify
+git clone https://github.com/Nabil-Official/Termuxify
+cd Termuxify
 bash termuxify.sh
 ```
 
